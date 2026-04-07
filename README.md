@@ -1,6 +1,6 @@
 # Terminal Setup 
 
-##Git
+### Git
 fedora 21+
 ```
 sudo dnf install git
